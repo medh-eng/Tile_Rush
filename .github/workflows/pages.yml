@@ -1,8 +1,14 @@
-name: Publish web preview
-# Opt-in: after merging to main, select GitHub Actions in Settings > Pages,
-# then run this workflow. Normal pushes do not publish a website.
+name: Publish website
+# Publishes games.medhaneekahealthcare.in: the Medhaneeka Games site (website/)
+# plus the playable Tile Rush build at /tile-rush/play/.
+# One-time setup: Settings > Pages > Source: GitHub Actions; Custom domain:
+# games.medhaneekahealthcare.in; tick Enforce HTTPS. DNS: CNAME games -> medh-eng.github.io
+# Runs on every push to main that touches the site or the game, or manually.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['website/**', 'src/**', 'index.html', 'styles.css', 'public/**', 'scripts/build-site.mjs']
 permissions:
   contents: read
   pages: write
@@ -19,11 +25,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm run check && npm test && npm run build
+      - run: npm run check && npm test && npm run build:site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: site-dist
   deploy:
     needs: build
     runs-on: ubuntu-latest

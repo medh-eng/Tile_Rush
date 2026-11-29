@@ -1,0 +1,5 @@
+# app-ads.txt for Medhaneeka Games (games.medhaneekahealthcare.in)
+# This must be the "Website" listed in Google Play Console for every game.
+# After creating the AdMob account, replace the line below with the exact
+# line AdMob shows under Apps > View all apps > app-ads.txt, e.g.:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

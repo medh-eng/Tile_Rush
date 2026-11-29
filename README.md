@@ -2,6 +2,9 @@
 
 An original neon rhythm arcade game for phones. Hold and drag sideways; the ball hops to the music and you steer it onto every tile.
 
+A **Medhaneeka Games** title, published by Medhaneeka Healthcare Private Limited.
+Website: [games.medhaneekahealthcare.in](https://games.medhaneekahealthcare.in) · Support: [support@medhaneekahealthcare.in](mailto:support@medhaneekahealthcare.in) · [Privacy Policy](https://games.medhaneekahealthcare.in/privacy/) · [Terms](https://games.medhaneekahealthcare.in/terms/)
+
 **Version 0.5 — drum & bass and punjabi.** Two more genres of ten original tracks each (170–180 BPM rollers with reese basses and an MC, and dhol-driven bhangra with tumbi, harmonium and a trap-bhangra track), joining pop and rock for nine worlds and 65 tracks in all. Everything from 0.3 and the 0.2 overhaul is still here: a full synthesised soundtrack, a perspective runway with a different world per genre, stars, perfect streaks, fever, one continue per run and a live menu preview.
 
 ## What is in the game
@@ -57,6 +60,17 @@ npm run test:browser
 
 GitHub Actions runs the syntax, unit, build and browser checks and uploads the web build and screenshots/video. For GitHub Pages, run the **Publish web preview** workflow from `main` after choosing **GitHub Actions** as the Pages source in the repository settings.
 
+## Website (games.medhaneekahealthcare.in)
+
+`website/` is the Medhaneeka Games site for **all** our games: home, the Tile Rush page, privacy policy, terms of service, support and data deletion page, `app-ads.txt`, sitemap and 404. `npm run site` builds it into `site-dist/` with the playable game at `/tile-rush/play/` and serves it at `http://localhost:4173`.
+
+The **Publish website** workflow deploys it to GitHub Pages on every push to `main` that touches the site or game. One-time setup:
+1. Repository Settings → Pages → Source: **GitHub Actions**.
+2. Same page → Custom domain: `games.medhaneekahealthcare.in`, then tick **Enforce HTTPS** once the certificate is issued.
+3. At the DNS host for medhaneekahealthcare.in, add a `CNAME` record: name `games`, value `medh-eng.github.io`.
+
+To add a game: create `website/<game>/index.html` (copy `tile-rush/`), add a card on `website/index.html`, a row in the "What each game uses" table in `website/privacy/index.html`, and a URL in `sitemap.xml`. How the games earn is planned in [docs/MONETIZATION.md](docs/MONETIZATION.md).
+
 ## Development parts
 
 | Part | Deliverable | Status |
@@ -67,7 +81,7 @@ GitHub Actions runs the syntax, unit, build and browser checks and uploads the w
 | 4 | Offline installation, Android package and device profiling | Planned |
 | 5 | Store readiness, closed testing and release | Planned |
 
-[Research and roadmap](docs/RESEARCH_AND_PLAN.md) · [Architecture](docs/ARCHITECTURE.md) · [0.4 QA](docs/VERSION_0_4_QA.md) · [0.3 QA and known limits](docs/PART_2_QA.md) · [Part 1 QA](docs/PART_1_QA.md)
+[Research and roadmap](docs/RESEARCH_AND_PLAN.md) · [Monetization](docs/MONETIZATION.md) · [Architecture](docs/ARCHITECTURE.md) · [0.4 QA](docs/VERSION_0_4_QA.md) · [0.3 QA and known limits](docs/PART_2_QA.md) · [Part 1 QA](docs/PART_1_QA.md)
 
 ## Scope
 
