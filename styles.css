@@ -149,3 +149,8 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 @keyframes rise { from { opacity: 0; transform: translateY(22px) scale(0.95); } }
 @keyframes starpop { from { transform: scale(0) rotate(-40deg); } }
 @media (prefers-reduced-motion: reduce) { #play, .multiplier.fever, .track[aria-pressed="true"] .disc, .hand { animation: none; } }
+
+/* --- privacy / terms / support links on the home screen --- */
+.legal-links { display: flex; justify-content: center; gap: 18px; padding-top: 10px; font-size: 0.78rem; letter-spacing: 0.06em; }
+.legal-links a { color: var(--muted); text-decoration: none; text-shadow: 0 1px 6px #000; padding: 4px 2px; }
+.legal-links a:hover, .legal-links a:focus-visible { color: #fff; }
