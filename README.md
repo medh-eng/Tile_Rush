@@ -72,3 +72,9 @@ GitHub Actions runs the syntax, unit, build and browser checks and uploads the w
 ## Scope
 
 A browser game, not an APK or a store release. All music is original and generated in code by the game's own synthesiser; there are no licensed songs, samples, ads, purchases or accounts. The pop and rock tracks borrow the tempos, grooves, chord loops and hook shapes that make dance-pop and rock work, but none reproduces an existing song, and the "vocals" are synthesised syllables, not a recorded singer or written lyrics. Scores stay on the device. Tile Rush has its own art, interface, music and charts; the bouncing-ball rhythm mechanic is a shared genre convention.
+
+## Publisher and support
+
+- **Publisher:** Medhaneeka Healthcare Private Limited, Nagpur, India — brand **Medhaneeka Games**
+- **Support email:** support@medhaneekahealthcare.in — use this one address everywhere: the Google Play listing (developer contact), the privacy policy, any in-game "Contact us" or credits screen, and replies to players.
+- **Website:** https://games.medhaneekahealthcare.in/ — the game's page and its privacy policy live there (privacy policy address: `https://games.medhaneekahealthcare.in/privacy-<game>.html`). Nothing about the game goes on the website before it is published on Google Play.
